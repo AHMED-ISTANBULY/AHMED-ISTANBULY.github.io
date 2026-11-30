@@ -1,24 +1,28 @@
-AHMED BASIM — SE310 CV WEBSITE
+AHMED BASIM — SE310 FINAL PROJECT WEBSITE
+
+Project topic: Personal CV and Software Engineering Portfolio
 
 Files:
-- index.html: CV page and required HTML elements
-- style.css: external stylesheet
-- images/avatar.svg: illustrated profile avatar
+- index.html: Home page with profile, education table, skills lists and audio player.
+- about.html: About, work experience, project description and contact form.
+- style.css: Shared external responsive stylesheet.
+- images/avatar.svg: Illustrated profile avatar.
+- media/portfolio-introduction.mp3: Original locally stored audio narration.
 
 Preview:
-Open index.html in a web browser.
+Open index.html in a browser. Use the navigation bar to move between the two pages.
 
-PUBLISH WITH GITHUB PAGES:
-1. Sign in to GitHub.
-2. Create a PUBLIC repository named exactly YOUR-GITHUB-USERNAME.github.io.
-3. Upload index.html, style.css and the images folder to the repository's top level.
-4. Open Settings > Pages.
-5. Under Build and deployment, choose Deploy from a branch.
-6. Select main and /(root), then click Save.
-7. Wait a few minutes and visit https://YOUR-GITHUB-USERNAME.github.io.
+GitHub Pages:
+1. Upload the contents of this folder to the root of the repository:
+   AHMED-ISTANBULY.github.io
+2. Commit the changes to the main branch.
+3. Open repository Settings > Pages.
+4. Confirm deployment source is Deploy from a branch, branch main, folder /(root).
+5. Wait for GitHub Pages deployment, then visit:
+   https://ahmed-istanbuly.github.io/
 
-BEFORE PUBLISHING:
-- Replace the generic GitHub link in index.html with your own GitHub profile URL.
-- Add your project details when available.
-- The contact form is a static practice form and does not send messages; visitors should use the email link.
-- The website is public. Do not add your phone number, home address, national ID or date of birth.
+Important:
+- The contact form uses a mailto action and depends on the visitor having a default email application configured.
+- The assignment requires actual cross-browser testing and screenshots from at least two browsers on two different devices/operating systems.
+- Validate both HTML pages and style.css using the official W3C validators after publishing. Add those official validator screenshots and the real second-device/browser test evidence to the final report before submission.
+- Student-supplied details are used; no unprovided project history or social profile was invented.

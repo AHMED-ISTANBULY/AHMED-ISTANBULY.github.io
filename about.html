@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About Ahmed Basim, his education, professional experience and contact information.">
+  <meta name="author" content="Ahmed Basim">
+  <title>About &amp; Contact | Ahmed Basim</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header" id="top">
+    <p class="eyebrow">GET TO KNOW ME</p>
+    <h1>About &amp; Contact</h1>
+    <p>Education, professional experience and ways to connect.</p>
+  </header>
+
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html" aria-current="page">About &amp; Contact</a>
+    <a href="index.html#education">Education</a>
+    <a href="index.html#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>About me</h2>
+      <p>My name is <strong>Ahmed Basim</strong>. I am a Software Engineering student with an interest in programming and web development. I value clear communication, organized work and continuous improvement.</p>
+      <p><u>I am committed to developing both technical and professional skills.</u></p>
+    </section>
+
+    <section id="experience">
+      <h2>Work experience</h2>
+      <article class="experience-card">
+        <h3>Executive Office Manager</h3>
+        <p class="company">R3</p>
+        <p>Professional experience in executive-office coordination and administrative support.</p>
+      </article>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="project-card">
+        <h3>Personal CV and Portfolio Website</h3>
+        <p>A multi-page website created as part of the SE 310 final project, using semantic HTML5, an external CSS stylesheet, responsive layouts, a data table, navigation, an audio player and a contact form.</p>
+        <p class="small-note">Additional academic project details can be added when completed and confirmed.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:ahmedistanbuly98@gmail.com">ahmedistanbuly98@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/AHMED-ISTANBULY" target="_blank" rel="noopener noreferrer">github.com/AHMED-ISTANBULY</a></p>
+      <div class="notice">
+        <strong>Contact form</strong>
+        <p>This form uses your default email application to prepare a message. If no email application is configured, use the email link above.</p>
+      </div>
+      <form class="contact-form" action="mailto:ahmedistanbuly98@gmail.com" method="post" enctype="text/plain">
+        <div class="form-field">
+          <label for="visitor-name">Name</label>
+          <input id="visitor-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="visitor-email">Email</label>
+          <input id="visitor-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="visitor-message">Message</label>
+          <textarea id="visitor-message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ahmed Basim. Personal academic portfolio.</p>
+    <a href="index.html">Return to home</a>
+  </footer>
+</body>
+</html>

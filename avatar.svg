@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title">
+<title id="title">Professional illustrated avatar</title>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dceafa"/><stop offset="1" stop-color="#8fb6dc"/></linearGradient></defs>
+<circle cx="200" cy="200" r="200" fill="url(#bg)"/>
+<circle cx="200" cy="145" r="76" fill="#c88962"/>
+<path d="M122 143c0-72 38-105 82-105 55 0 88 39 82 111-19-22-37-37-73-40-31 19-58 27-91 34z" fill="#263449"/>
+<path d="M70 400c9-91 58-143 130-143s121 52 130 143" fill="#203a5b"/>
+<path d="M151 264l49 48 49-48 24 21-73 115-73-115z" fill="#fff"/>
+<path d="M178 312h44l-10 88h-24z" fill="#2d669b"/>
+<circle cx="173" cy="151" r="6" fill="#263449"/><circle cx="227" cy="151" r="6" fill="#263449"/>
+<path d="M179 190q21 17 42 0" fill="none" stroke="#7b4538" stroke-width="6" stroke-linecap="round"/>
+</svg>
